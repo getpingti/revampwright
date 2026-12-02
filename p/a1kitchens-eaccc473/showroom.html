@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Kitchen Cabinet Showroom &mdash; A-1 Kitchens by Sierra</title><meta name="robots" content="noindex,nofollow">
+<script src="/assets/js/jquery-1.7.1.min.js"></script>
+<script src="/assets/js/jquery.isotope.min.js"></script>
+<style>.sr-split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}@media(max-width:960px){.sr-split{grid-template-columns:1fr}}</style><style>
+:root{--acc:#5B7553;--acc-d:#46603F;--clay:#B07A5A;--bg:#E8E3D8;--paper:#FFFFFF;--ink:#2E3A2B;--mut:#5F6B58;--dark:#2E3A2B;--line:#D8D2C4;--grey:#F2EFE9;--head:Optima,'Palatino Linotype',serif;--body:'Avenir Next',Avenir,'Segoe UI',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.7;font-size:15.5px;padding-bottom:54px}
+a{color:var(--acc-d)}
+img{display:block;max-width:100%}
+.sg-wrap{max-width:1080px;margin:0 auto;padding:0 48px}
+h1,h2,h3{font-family:var(--head);color:var(--ink);line-height:1.2;font-weight:700}
+h2{font-size:36px;margin:10px 0 14px}
+h3{font-size:22px}
+.sg-kick{font-size:12px;font-weight:700;letter-spacing:3.5px;text-transform:uppercase;color:var(--clay)}
+.sg-dek{color:var(--mut);max-width:640px;font-size:16px}
+.sg-btn{display:inline-block;background:var(--acc);color:#fff!important;padding:14px 28px;font-weight:700;letter-spacing:1px;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;font-size:13px;font-family:var(--body);transition:.2s;border-radius:4px}
+.sg-btn:hover{background:var(--acc-d)}
+.sg-btn.ghost{background:transparent;border:2px solid var(--ink);color:var(--ink)!important}
+.sg-btn.ghost:hover{background:var(--ink);color:#fff!important}
+/* fixed left vertical nav */
+.sg-side{position:fixed;left:0;top:0;bottom:0;width:264px;background:var(--dark);color:#E8E3D8;display:flex;flex-direction:column;z-index:900;padding:28px 26px 120px}
+.sg-side .sg-brand{display:block;text-decoration:none;color:#fff;font-family:var(--head);font-size:24px;line-height:1.25}
+.sg-side .sg-brand span{display:block;font-size:11px;letter-spacing:3px;color:#B9C4B2;text-transform:uppercase;font-family:var(--body);margin-top:6px}
+.sg-side nav{display:flex;flex-direction:column;gap:2px;margin-top:44px;flex:1}
+.sg-side nav a{color:#E8E3D8;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:1px;padding:11px 10px;border-left:3px solid transparent}
+.sg-side nav a:hover{color:#fff;border-left-color:var(--clay)}
+.sg-side nav a.on{color:#fff;border-left-color:var(--acc)}
+.sg-side nav a.soon{opacity:.45}
+.sg-sidefoot{border-top:1px solid #46543F;padding-top:18px;font-size:14px;line-height:1.9}
+.sg-sidefoot .fc-lock{color:#F0D9C8}
+.sg-sidefoot .sg-lab{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#9AA88F}
+.sg-topbar{display:none}
+.sg-main{margin-left:264px}
+.nav-toggle{display:none}
+/* hero: split left text / right image */
+.sg-hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:84px 48px 72px}
+.sg-hero h1{font-size:48px;margin:14px 0 16px}
+.sg-hero p{color:var(--mut);font-size:17px;margin-bottom:26px}
+.sg-hero .sg-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.sg-hero .sg-since{font-family:var(--head);font-size:15px;color:var(--acc-d);font-weight:700}
+.sg-hero .sg-pic img{width:100%;height:440px;object-fit:cover;border-radius:6px}
+.sg-hero .sg-pic figcaption{font-size:13.5px;color:var(--mut);margin-top:10px}
+section{padding:76px 0}
+section.sg-white{background:var(--paper)}
+section.sg-green{background:#DDE6D8}
+.sg-center{text-align:center}
+.sg-center .sg-dek{margin:0 auto}
+/* services: horizontal numbered rows */
+.sg-serv{margin-top:40px;border-top:1px solid var(--line)}
+.sg-svrow{display:grid;grid-template-columns:80px 1fr auto;gap:24px;align-items:center;padding:26px 4px;border-bottom:1px solid var(--line)}
+.sg-svrow .sg-no{font-family:var(--head);font-size:34px;color:var(--acc)}
+.sg-svrow h3{font-size:23px;margin-bottom:2px}
+.sg-svrow p{color:var(--mut);font-size:15px;max-width:560px}
+.sg-svrow a{color:var(--acc-d);font-weight:700;text-decoration:none;font-size:13px;letter-spacing:1px;text-transform:uppercase;white-space:nowrap}
+/* works: 2-col big image cards (Gallery Style One, 50% cards) */
+.sg-works #gal-grid .kcard{width:50%}
+.sg-works #gal-grid .kcard .ph{aspect-ratio:16/10}
+.sg-works .sg-cap{padding:14px 4px 0;font-family:var(--head);font-size:19px}
+.sg-works .sg-cap span{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay);font-family:var(--body);margin-bottom:2px}
+/* about: overlapping images + green quote band */
+.sg-about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.sg-about .sg-pics{position:relative;height:420px}
+.sg-about .sg-pics img{position:absolute;object-fit:cover;border-radius:6px}
+.sg-about .sg-pics img:first-child{width:72%;height:320px;left:0;top:0}
+.sg-about .sg-pics img:last-child{width:58%;height:240px;right:0;bottom:0;border:6px solid var(--bg)}
+.sg-about p{color:var(--mut);margin-bottom:14px}
+.sg-quote{background:var(--acc);color:#fff;padding:56px 0;text-align:center}
+.sg-quote blockquote{font-family:var(--head);font-size:28px;line-height:1.45;max-width:760px;margin:0 auto}
+.sg-quote cite{display:block;margin-top:16px;font-size:14px;letter-spacing:2px;text-transform:uppercase;font-style:normal;color:#D8E2D2}
+/* contact: light-green card form */
+.sg-contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.sg-info h3{margin-bottom:8px}
+.sg-info .sg-row2{padding:18px 0;border-bottom:1px solid #C9D4C2}
+.sg-info .sg-row2 .sg-lab{font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--acc-d)}
+.sg-info .sg-row2 .sg-val{font-family:var(--head);font-size:21px;margin-top:4px}
+.sg-info .sg-row2 .sg-val a{color:var(--ink);text-decoration:none}
+.sg-info .sg-row2 p{color:var(--mut);font-size:14.5px;margin-top:2px}
+.sg-form .sg-box{background:#fff;border:1px solid var(--line);padding:32px;display:block;border-radius:6px}
+.sg-form label{font-size:11px;font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:2px;display:block;margin-bottom:7px}
+.sg-form input,.sg-form select,.sg-form textarea{width:100%;padding:12px 13px;border:1.5px solid var(--line);border-radius:4px;font-size:15.5px;background:#fff;color:var(--ink);margin-bottom:16px;font-family:var(--body)}
+.sg-form .sg-note{font-size:13.5px;color:var(--mut);margin-top:12px}
+.sg-form .sg-req{color:var(--clay)}
+footer{background:var(--dark);color:#B9C4B2;padding:56px 0 0;font-size:15px}
+footer .sg-cols{display:grid;grid-template-columns:1.4fr 1fr 1.3fr;gap:36px}
+footer h4{color:#fff;font-family:var(--body);font-size:12px;text-transform:uppercase;letter-spacing:2.5px;margin-bottom:16px}
+footer a{color:#B9C4B2;text-decoration:none}
+footer a:hover{color:#fff}
+footer ul{list-style:none}
+footer li{margin:9px 0}
+footer .sg-wordmark{font-family:var(--head);font-size:26px;color:#fff}
+footer .sg-wordmark span{color:#D8A583}
+footer .fc-lock{color:#F0D9C8}
+footer .sg-footbot{border-top:1px solid #46543F;margin-top:44px;padding:18px 0 20px;font-size:13.5px;color:#8A9781;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer .sg-footbot a{color:#B9C4B2}
+@media(max-width:960px){.sg-side{display:none;position:fixed;left:0;top:0;bottom:0;width:280px;box-shadow:0 0 40px rgba(0,0,0,.4)}.sg-side.open{display:flex}.sg-topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--dark);color:#fff;padding:10px 18px;position:sticky;top:0;z-index:901}.sg-topbar .sg-brand-mini{color:#fff;text-decoration:none;font-family:var(--head);font-size:20px}.nav-toggle{display:block;font-size:26px;line-height:1;padding:6px 8px;background:none;border:0;cursor:pointer;color:#fff}.sg-main{margin-left:0}.sg-wrap{padding:0 24px}.sg-hero{grid-template-columns:1fr;padding:48px 24px}.sg-hero h1{font-size:32px}.sg-hero .sg-pic img{height:300px}.sg-serv .sg-svrow{grid-template-columns:56px 1fr;gap:14px}.sg-serv .sg-svrow a{display:none}.sg-works #gal-grid .kcard{width:100%;padding:0 0 18px}.sg-about{grid-template-columns:1fr}.sg-about .sg-pics{height:340px}.sg-contact{grid-template-columns:1fr}footer .sg-cols{grid-template-columns:1fr 1fr}.cmp-frame{height:360px}.cmp-frame iframe{transform:scale(.31)}}
+</style><style>
+.ftabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:36px}
+.ftab{background:transparent;border:1.5px solid var(--ink);padding:10px 20px;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;cursor:pointer;color:var(--ink);font-family:var(--body)}
+.ftab:hover{border-color:var(--acc);color:var(--acc)}
+.ftab.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.gal2{display:block;overflow:hidden}
+.kcard{width:33.3%;padding:0 9px 18px;box-sizing:border-box;float:left;cursor:pointer}
+.kcard .ph{overflow:hidden;aspect-ratio:4/3;background:var(--grey);position:relative}
+.kcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.kcard:hover .ph img{transform:scale(1.07)}
+.kcard .ph::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,.35) url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27%23ffffff%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%3E%3Ccircle%20cx%3D%2711%27%20cy%3D%2711%27%20r%3D%277%27%2F%3E%3Cline%20x1%3D%2721%27%20y1%3D%2721%27%20x2%3D%2716.5%27%20y2%3D%2716.5%27%2F%3E%3C%2Fsvg%3E") center/44px no-repeat;opacity:0;transition:opacity .3s}
+.kcard:hover .ph::after{opacity:1}
+</style><style>
+.fc-lock{cursor:pointer;border-bottom:1px dotted var(--acc)}
+.fc-lock.fc-peek{background:#FFF3D6;color:#20180f;font-weight:700;padding:0 3px}
+.fc-live{cursor:default;border-bottom:none;font-weight:600}
+#fc-bar{position:fixed;left:0;right:0;bottom:0;z-index:999;background:var(--dark);color:#EDE3D0;padding:11px 16px;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;font-size:14.5px;box-shadow:0 -2px 14px rgba(0,0,0,.3)}
+#fc-bar button{background:var(--acc);color:#fff;border:0;padding:9px 18px;font-weight:700;cursor:pointer;letter-spacing:.6px;font-family:var(--body);white-space:nowrap;flex-shrink:0}
+#fc-bar .fc-swap{color:#FFE1A8;text-decoration:underline;font-weight:600;white-space:normal;flex:1 1 auto;text-align:center}
+#fc-bar.done{background:#1d5c33}#fc-bar-t{flex:1 1 100%;text-align:center}@media(max-width:640px){#fc-bar{padding:10px 12px;gap:8px;font-size:13.5px}#fc-bar button{padding:8px 14px}}
+#fc-mask{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:1000;display:none;align-items:center;justify-content:center;padding:18px}
+#fc-modal{background:#fff;max-width:430px;width:100%;padding:32px 30px;text-align:center;max-height:92vh;overflow:auto}
+#fc-modal h3{font-family:var(--head);font-size:26px;color:var(--ink);margin-bottom:8px}
+#fc-modal p{color:#5c5648;font-size:15px}
+#fc-modal .price{font-family:var(--head);font-size:42px;color:var(--ink);margin:12px 0 2px}
+#fc-modal input{width:100%;padding:12px;border:1.5px solid #ddd3bf;font-size:16px;text-align:center;letter-spacing:1px;margin:12px 0 10px;text-transform:uppercase}
+#fc-modal .buy{display:block;background:var(--dark);color:#fff;padding:13px;font-weight:700;text-decoration:none;margin-top:14px}
+#fc-modal .act{display:block;width:100%;background:var(--acc);color:#fff;border:0;padding:13px;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none}
+#fc-modal .x{float:right;background:none;border:0;font-size:21px;cursor:pointer;color:#8b8074}
+#fc-err{color:#c0392b;font-size:14px;min-height:19px}
+#fc-done-panel{display:none}
+.confetti{position:fixed;top:-12px;z-index:1001;pointer-events:none;border-radius:2px}
+@keyframes fcfall{to{transform:translateY(105vh) rotate(720deg)}}
+.shake{animation:shk .3s}
+@keyframes shk{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+#cmp-pill{position:fixed;right:16px;bottom:64px;z-index:998;background:#fff;border:1.5px solid var(--ink);color:var(--ink);padding:10px 16px;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.25);font-family:var(--body)}
+#cmp-pill:hover{background:var(--bg)}
+#cmp-mask{position:fixed;inset:0;background:rgba(0,0,0,.74);z-index:1002;display:none;align-items:center;justify-content:center;padding:16px}
+#cmp-box{background:#fff;max-width:920px;width:96vw;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.cmp-head{display:flex;align-items:center;gap:12px;background:var(--dark);color:#fff;padding:13px 18px;font-size:15px}
+.cmp-head b{flex:1}
+.cmp-head button{background:none;border:0;color:#fff;font-size:22px;cursor:pointer;line-height:1}
+.cmp-frame{height:450px;overflow:hidden;background:#cfc8ba;position:relative}
+.cmp-frame iframe{width:1180px;height:780px;border:0;transform:scale(.75);transform-origin:0 0}
+.cmp-foot{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:14px 18px;font-size:15px;color:var(--mut)}
+.cmp-foot button{margin-left:auto;background:var(--acc);color:#fff;border:0;padding:10px 18px;font-weight:700;cursor:pointer}
+#lb-mask{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:1003;display:none;align-items:center;justify-content:center;padding:20px}
+#lb-mask.open{display:flex}
+#lb-box{position:relative;max-width:94vw;max-height:88vh}
+#lb-box img{max-width:94vw;max-height:88vh;width:auto;height:auto;display:block;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+#lb-close{position:absolute;top:-14px;right:-14px;width:36px;height:36px;border-radius:50%;background:#fff;color:var(--ink);border:0;font-size:20px;cursor:pointer;line-height:1;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+#lb-prev,#lb-next{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;border:0;font-size:26px;line-height:1;cursor:pointer}
+#lb-prev{left:14px}
+#lb-next{right:14px}
+#lb-prev:disabled,#lb-next:disabled{opacity:.3;cursor:default}
+#lb-cap{margin-top:12px;text-align:center;color:#fff;font-size:14px}
+</style></head>
+<body>
+<aside class="sg-side t-hd" id="sg-side"><img src="/assets/img/a1kitchens/logo.jpg" alt="A-1 Kitchens by Sierra" style="width:100%;height:auto;border-radius:4px;margin-bottom:8px">A-1 Kitchens<span>by Sierra &middot; El Paso, TX</span><nav><a href="index.html">Home</a><a href="#" class="soon" onclick="return false">Designers</a><a href="#" class="soon" onclick="return false">Remodelers</a><a href="#" class="soon" onclick="return false">Price</a><a href="showroom.html" class="on">Showroom</a><a href="#" class="soon" onclick="return false">Essentials</a><a href="index.html#contact">Contact Us</a></nav><div class="sg-sidefoot"><div class="sg-lab">Call</div><div><span class="fc-lock" data-v="915-566-0095" data-ph="(123) 456-7890">(123) 456-7890</span></div><div class="sg-lab" style="margin-top:10px">Email</div><div><span class="fc-lock" data-v="sergio@A-1Kitchens.com" data-ph="sample@revampwright.com">sample@revampwright.com</span></div></div></aside><div class="sg-topbar"><a class="sg-brand-mini" href="index.html">A-1 Kitchens<span>by Sierra &middot; El Paso, TX</span></a><button class="nav-toggle" type="button" data-target="#sg-side" aria-label="Menu" aria-expanded="false">&#9776;</button></div><main class="sg-main"><section class="sg-white"><div class="sg-wrap" style="padding-top:56px"><span class="sg-kick">Showroom</span><h2 style="font-size:40px">Visit our kitchen cabinet showroom</h2><p class="sg-dek">Our state-of-the-art showroom and idea center &mdash; fantastic kitchens and custom cabinetry for any room.</p></div></section><section><div class="sg-wrap"><div class="sr-split"><div><h3 style="font-size:26px;margin-bottom:12px">The Idea Center</h3><p style="color:#5c5648;margin-bottom:14px">Explore the kitchen of your dreams with an interior design professional. Visit our kitchen cabinet showroom and idea center &mdash; you are sure to get great ideas for your next home project.</p><p style="color:#5c5648;margin-bottom:14px">Claim your free kitchen design and estimate by bringing your wall measurements to our showroom, or have one of our professional designers visit your project.</p><p style="margin-top:22px"><strong>Visit:</strong> 3012 E. Yandell, El Paso, TX<br><strong>Call:</strong> <span class="fc-lock" data-v="915-566-0095" data-ph="(123) 456-7890">(123) 456-7890</span><br><strong>Email:</strong> <span class="fc-lock" data-v="sergio@A-1Kitchens.com" data-ph="sample@revampwright.com">sample@revampwright.com</span></p></div><figure><img src="/assets/img/a1kitchens/kitchen-showroom-360.jpg" alt="Inside the A-1 Kitchens showroom" style="width:100%;height:auto;border-radius:6px"><figcaption style="font-size:13.5px;color:#5c5648;margin-top:10px">Inside the showroom &mdash; 3012 E. Yandell, El Paso, TX</figcaption></figure></div></div></section><section class="sg-white"><div class="sg-wrap"><span class="sg-kick">From the Showroom</span><h2>Kitchens, showroom &amp; workshop</h2><p class="sg-dek">A few recent kitchens and showroom pieces &mdash; click any photo to see it larger.</p><div class="sg-works" style="margin-top:36px"><div class="ftabs"><button type="button" class="ftab on" data-filter="all">All</button><button type="button" class="ftab" data-filter="kitchen">Kitchen</button><button type="button" class="ftab" data-filter="showroom">Showroom</button><button type="button" class="ftab" data-filter="workshop">Workshop</button></div><div class="gal2" id="gal-grid"><div class="kcard" data-cat="kitchen"><div class="ph"><img src="/assets/img/a1kitchens/slide-2.jpg" data-full="/assets/img/a1kitchens/slide-2.jpg" alt="Kitchen cabinets in El Paso"></div></div><div class="kcard" data-cat="showroom"><div class="ph"><img src="/assets/img/a1kitchens/kitchen-cabinet-showroom-el-paso.jpg" data-full="/assets/img/a1kitchens/kitchen-cabinet-showroom-el-paso.jpg" alt="Showroom display"></div></div><div class="kcard" data-cat="kitchen"><div class="ph"><img src="/assets/img/a1kitchens/slide-3.jpg" data-full="/assets/img/a1kitchens/slide-3.jpg" alt="Bright white kitchen with island"></div></div><div class="kcard" data-cat="kitchen"><div class="ph"><img src="/assets/img/a1kitchens/slide-1.jpg" data-full="/assets/img/a1kitchens/slide-1.jpg" alt="Dark wood kitchen with island"></div></div><div class="kcard" data-cat="showroom"><div class="ph"><img src="/assets/img/a1kitchens/kitchen-cabinets-showroom.jpg" data-full="/assets/img/a1kitchens/kitchen-cabinets-showroom.jpg" alt="Cabinet showroom"></div></div><div class="kcard" data-cat="kitchen"><div class="ph"><img src="/assets/img/a1kitchens/kitchen-design-el-paso.jpg" data-full="/assets/img/a1kitchens/kitchen-design-el-paso.jpg" alt="Kitchen design"></div></div><div class="kcard" data-cat="kitchen"><div class="ph"><img src="/assets/img/a1kitchens/slide-4.jpg" data-full="/assets/img/a1kitchens/slide-4.jpg" alt="Kitchen cabinets in El Paso"></div></div><div class="kcard" data-cat="workshop"><div class="ph"><img src="/assets/img/a1kitchens/kitchen-cabinets-installers.jpg" data-full="/assets/img/a1kitchens/kitchen-cabinets-installers.jpg" alt="Cabinet installers"></div></div><div class="kcard" data-cat="workshop"><div class="ph"><img src="/assets/img/a1kitchens/kitchen-cabinets-factory.jpg" data-full="/assets/img/a1kitchens/kitchen-cabinets-factory.jpg" alt="Cabinet factory"></div></div><div class="kcard" data-cat="showroom"><div class="ph"><img src="/assets/img/a1kitchens/kitchen-showroom-360.jpg" data-full="/assets/img/a1kitchens/kitchen-showroom-360.jpg" alt="Showroom 360 view"></div></div></div></div></div></section><section><div class="sg-wrap"><div class="sg-center"><span class="sg-kick">Free Design &amp; Estimate</span><h2>Come see the showroom &mdash; or get a free design</h2><p class="sg-dek">Bring your wall measurements, or have one of our designers visit your project.</p><p style="margin-top:22px"><a class="sg-btn" href="index.html#contact">Get a free quote &rsaquo;</a></p></div></div></section><footer><div class="sg-wrap"><div class="sg-cols"><div><div class="sg-wordmark">A-1 KITCHENS<span> &middot; by Sierra</span></div><p style="margin-top:12px">Custom kitchen cabinets in El Paso, Texas and Las Cruces, New Mexico — designed, built, and installed by one team.</p><p style="margin-top:10px">3012 E. Yandell, El Paso, TX</p></div><div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="#">Designers</a></li><li><a href="#">Remodelers</a></li><li><a href="#">Price</a></li><li><a href="showroom.html">Showroom</a></li><li><a href="#">Essentials</a></li><li><a href="index.html#contact">Contact Us</a></li></ul></div><div><h4>Contact</h4><ul><li>Phone: <span class="fc-lock" data-v="915-566-0095" data-ph="(123) 456-7890">(123) 456-7890</span></li><li>Email: <span class="fc-lock" data-v="sergio@A-1Kitchens.com" data-ph="sample@revampwright.com">sample@revampwright.com</span></li><li>3012 E. Yandell, El Paso, TX</li></ul></div></div><div class="sg-footbot"><span>&copy; A-1 Kitchens by Sierra</span><span>Custom Kitchens &amp; Cabinetry</span><a href="#">Back to top &uarr;</a></div></div></footer></main>
+<button id="cmp-pill" type="button">&#128336; Before: our old website</button><div id="cmp-mask"><div id="cmp-box"><div class="cmp-head"><b>Our old website &mdash; the site as it looks today</b><button id="cmp-close" type="button">&times;</button></div><div class="cmp-frame"><iframe src="old.html" title="Old website" loading="lazy"></iframe></div><div class="cmp-foot"><span>Same business, same workshop, same phone number. Only the website changed.</span><button id="cmp-after" type="button">See the new one &rarr;</button></div></div></div><div id="lb-mask"><div id="lb-box"><button id="lb-close" type="button" aria-label="Close">&times;</button><img id="lb-img" alt=""><button id="lb-prev" type="button" aria-label="Previous">&#8249;</button><button id="lb-next" type="button" aria-label="Next">&#8250;</button><div id="lb-cap"></div></div></div><div id="fc-bar"><span id="fc-bar-t">This is a finished website in preview &mdash; contact details activate when the owner activates the site.</span><a class="fc-swap" href="/p/a1kitchens-eaccc473-cool/showroom.html">Not your style? See the other design &rsaquo;</a><button id="fc-bar-b" type="button">Activate &mdash; $499</button></div><div id="fc-mask"><div id="fc-modal"><div id="fc-form-panel"><button class="x" id="fc-close" type="button">&times;</button><h3>Activate this website</h3><p>One-time payment. Includes the first 12 months of hosting &amp; care, then $299/year (cancel anytime).</p><div class="price">$499</div><p>7-day money-back guarantee.</p><a class="buy" href="/pricing.html">Buy &amp; get your activation code</a><p style="margin:16px 0 0">Already have a code?</p><input id="fc-code" type="text" placeholder="ENTER CODE" autocomplete="off"><div id="fc-err"></div><button class="act" id="fc-go" type="button">Activate my website</button><p style="margin-top:12px;font-size:13.5px">Your activation code was emailed to you and is shown on your payment success page.</p></div><div id="fc-done-panel"><div style="font-size:44px">&#127881;</div><h3>Your website is live!</h3><p>Congratulations &mdash; this website is now officially open at<br><b>a1kitchens.revampwright.com</b></p><p style="margin-top:10px">Your free custom domain (.cc) will be connected within 24 hours. Dashboard access details are on their way to your inbox.</p><a class="act" id="fc-close2" href="https://a1kitchens.revampwright.com" style="margin-top:16px">View my live website</a></div></div></div><script>
+(function(){
+var CODE='RW-2026-6M3A',KEY='rw_act_demo',done=false;
+function $(s){return document.querySelector(s)}
+function setDone(){done=true;$('#fc-bar').style.display='none';var cp=document.getElementById('cmp-pill');if(cp)cp.style.display='none';document.body.style.paddingBottom='0';document.querySelectorAll('.fc-lock').forEach(function(el){el.textContent=el.getAttribute('data-v');el.classList.remove('fc-peek');el.classList.add('fc-live');});}
+function openM(){if(done)return;$('#fc-mask').style.display='flex';setTimeout(function(){$('#fc-code').focus()},60);}
+function closeM(){$('#fc-mask').style.display='none';}
+function confetti(){var colors=['#5B7553','#B07A5A','#E8E3D8','#2E3A2B'];for(var i=0;i<110;i++){var d=document.createElement('div');d.className='confetti';var s=6+Math.random()*7;d.style.cssText='left:'+(Math.random()*100)+'vw;width:'+s+'px;height:'+(s*0.55)+'px;background:'+colors[i%colors.length]+';animation:fcfall '+(2.2+Math.random()*1.8)+'s ease-in forwards;transform:rotate('+(Math.random()*360)+'deg)';document.body.appendChild(d);setTimeout(function(el){el.remove()},4500,d);}}
+function tryAct(){var v=$('#fc-code').value.trim().toUpperCase();if(v===CODE){closeM();setDone();confetti();$('#fc-mask').style.display='flex';$('#fc-form-panel').style.display='none';$('#fc-done-panel').style.display='block';}else{$('#fc-err').textContent='That code doesn\'t match. Please check the code in your email and try again.';$('#fc-modal').classList.remove('shake');void $('#fc-modal').offsetWidth;$('#fc-modal').classList.add('shake');}}
+/* hardening 2026-11-16: immediate ?activate + submit guard + direct hover-peek */
+if(new URLSearchParams(location.search).get('activate')==='1'){openM();}
+if(location.hostname.endsWith('.revampwright.com')&&location.hostname!=='www.revampwright.com'){setDone();} /* unlock2 2026-11-16: subdomain auto-unlock (immediate) */
+document.addEventListener('submit',function(e){if(!done){e.preventDefault();e.stopPropagation();openM();}},true);
+document.querySelectorAll('.fc-lock').forEach(function(el){el.addEventListener('mouseenter',function(){if(!done){el.textContent=el.getAttribute('data-v');el.classList.add('fc-peek');}});el.addEventListener('mouseleave',function(){if(!done){el.textContent=el.getAttribute('data-ph');el.classList.remove('fc-peek');}});});
+/* click handler at IIFE level 2026-11-16 (race fix: register before DOMContentLoaded so fc-go works the moment the modal opens) */
+document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-fc-open],.fc-lock');
+    if(t&&!done){e.preventDefault();openM();}
+    if(e.target.id==='fc-mask'){closeM();}
+    if(e.target.id==='fc-close'){closeM();}
+    if(e.target.id==='fc-go'){tryAct();}
+    if(e.target.id==='fc-bar-b'){openM();}
+    if(e.target.id==='cmp-pill'){$('#cmp-mask').style.display='flex';}
+    if(e.target.id==='cmp-mask'||e.target.id==='cmp-close'||e.target.id==='cmp-after'){$('#cmp-mask').style.display='none';}
+  });
+document.addEventListener('DOMContentLoaded',function(){
+  function postForm(fd,b,okText){fetch('/api/contact',{method:'POST',body:fd}).then(function(r){return r.json();}).then(function(j){if(j.ok){b.textContent=okText;}else{b.disabled=false;b.textContent='Something went wrong \u2014 please call or email instead';}}).catch(function(){b.disabled=false;b.textContent='Something went wrong \u2014 please call or email instead';});}
+  var qf=document.getElementById('qform');
+  if(qf){qf.addEventListener('submit',function(e){e.preventDefault();if(!done){openM();return;}var b=document.getElementById('qbtn');b.disabled=true;b.textContent='Sending\u2026';postForm(new FormData(qf),b,'\u2713 Request received');});}
+  var mf=document.getElementById('mform');
+  if(mf){mf.addEventListener('submit',function(e){e.preventDefault();if(!done){openM();return;}var b=document.getElementById('mbtn');b.disabled=true;b.textContent='Sending\u2026';var fd=new FormData(mf);var ph=(fd.get('phone')||'').toString().trim(),em=(fd.get('email')||'').toString().trim();fd.set('project','Moulding order \u2014 '+((fd.get('product_code')||'').toString().trim()));fd.set('contact',ph+(em?(' / '+em):''));fd.set('notes','Dimensions: '+((fd.get('dimensions')||'').toString().trim())+'; Quantity: '+((fd.get('quantity')||'').toString().trim())+'; Wood species: '+((fd.get('wood_species')||'').toString().trim()));postForm(fd,b,'\u2713 Order received');});}
+  var nf=document.getElementById('nform');
+  if(nf){nf.addEventListener('submit',function(e){e.preventDefault();if(!done){openM();return;}var b=document.getElementById('nbtn');b.disabled=true;b.textContent='Subscribing\u2026';var fd=new FormData();fd.set('name','Newsletter subscriber');fd.set('project','Newsletter signup');fd.set('contact',(nf.querySelector('[name=nemail]').value||'').trim());fd.set('notes','');var tk=nf.querySelector('[name=cf-turnstile-response]');if(tk)fd.set('cf-turnstile-response',tk.value);postForm(fd,b,'\u2713 Subscribed');});}
+  
+  document.addEventListener('mouseover',function(e){var t=e.target.closest('.fc-lock');if(t&&!done){t.textContent=t.getAttribute('data-v');t.classList.add('fc-peek');}});
+  document.addEventListener('mouseout',function(e){var t=e.target.closest('.fc-lock');if(t&&!done){t.textContent=t.getAttribute('data-ph');t.classList.remove('fc-peek');}});
+  var ftabs=document.querySelectorAll('.ftab'),ggrid=document.getElementById('gal-grid');
+  if(ggrid&&window.jQuery){var $grid=jQuery('#gal-grid');$grid.isotope({itemSelector:'.kcard',layoutMode:'fitRows'});
+  ftabs.forEach(function(b){b.addEventListener('click',function(){ftabs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.getAttribute('data-filter');$grid.isotope({filter:f==='all'?'*':function(){return jQuery(this).attr('data-cat')===f;}});});});}
+  var lbm=document.getElementById('lb-mask'),lbi=document.getElementById('lb-img'),lbCap=document.getElementById('lb-cap'),lbPrev=document.getElementById('lb-prev'),lbNext=document.getElementById('lb-next'),lbList=[],lbIdx=0,lbCapFn=null;
+  function lbShow(i){lbIdx=i;var card=lbList[lbIdx];var im=card.querySelector('.ph img');if(im)lbi.src=im.getAttribute('data-full')||im.getAttribute('src');lbCap.textContent=lbCapFn?lbCapFn(card,lbIdx,lbList.length):('Image '+(lbIdx+1)+' of '+lbList.length);lbPrev.disabled=(lbIdx===0);lbNext.disabled=(lbIdx===lbList.length-1);}
+  function openLb(gridSel,card,capFn){var grid=document.querySelector(gridSel);if(!grid)return;lbList=Array.prototype.filter.call(grid.querySelectorAll('.kcard,.dcard'),function(c){return !c.classList.contains('isotope-hidden');});lbCapFn=capFn||null;var i=lbList.indexOf(card);if(i<0)i=0;lbShow(i);lbm.classList.add('open');}
+  function closeLb(){lbm.classList.remove('open');lbi.removeAttribute('src');}
+  function doorCap(card,i,n){return card.getAttribute('data-fin')+' \u2014 '+card.getAttribute('data-sty')+' \u00b7 '+(i+1)+' of '+n;}
+  document.querySelectorAll('#gal-grid .kcard').forEach(function(c){c.addEventListener('click',function(){openLb('#gal-grid',c,null);});});
+  document.querySelectorAll('#door-grid .dcard').forEach(function(c){c.addEventListener('click',function(){openLb('#door-grid',c,doorCap);});});
+  var lbClose=document.getElementById('lb-close');if(lbClose){lbClose.addEventListener('click',function(e){e.stopPropagation();closeLb();});}
+  if(lbPrev){lbPrev.addEventListener('click',function(e){e.stopPropagation();if(lbIdx>0)lbShow(lbIdx-1);});}
+  if(lbNext){lbNext.addEventListener('click',function(e){e.stopPropagation();if(lbIdx<lbList.length-1)lbShow(lbIdx+1);});}
+  if(lbm){lbm.addEventListener('click',function(e){if(e.target===lbm)closeLb();});}
+  document.addEventListener('keydown',function(e){if(!lbm.classList.contains('open'))return;if(e.key==='Escape')closeLb();else if(e.key==='ArrowLeft'&&lbIdx>0)lbShow(lbIdx-1);else if(e.key==='ArrowRight'&&lbIdx<lbList.length-1)lbShow(lbIdx+1);});
+  $('#fc-code').addEventListener('keydown',function(e){if(e.key==='Enter'){tryAct();}});
+  if (location.hostname.endsWith('.revampwright.com')&&location.hostname!=='www.revampwright.com'){setDone();}
+  if (new URLSearchParams(location.search).get('activate')==='1'){openM();}
+});
+  window.addEventListener('pageshow',function(){if(location.hostname.endsWith('.revampwright.com')&&location.hostname!=='www.revampwright.com'){setDone();}if(new URLSearchParams(location.search).get('activate')==='1'){openM();}}); /* unlock2 2026-11-16: subdomain auto-unlock on pageshow (bfcache) */
+})();
+</script><script>(function(){var b=document.querySelector('.nav-toggle');if(!b)return;var n=null;var sel=b.getAttribute('data-target');if(sel){n=document.querySelector(sel);}else{var h=b.closest('header,aside');n=h?h.querySelector('nav'):null;}if(!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script><script>
+// Visit tracking (first-party, no cookies): records a page view on load and
+// the dwell time when the page is hidden. Sent to /api/track, stored in D1.
+// Heartbeat: every 30s while the page is visible, records current dwell, so a
+// single-page visit closed directly still leaves a dwell record.
+(function(){try{var sid=sessionStorage.getItem('rw_sid');if(!sid){sid=Math.random().toString(36).slice(2)+Date.now().toString(36);sessionStorage.setItem('rw_sid',sid);}var start=Date.now();var finalSent=false;function send(ev,dw){var body=JSON.stringify({host:location.hostname,path:location.pathname,session:sid,event:ev,dwell_ms:dw||0,referrer:document.referrer||''});if(navigator.sendBeacon){navigator.sendBeacon('/api/track',new Blob([body],{type:'application/json'}));}else{fetch('/api/track',{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true}).catch(function(){});}}send('view',0);function dwell(){if(finalSent)return;finalSent=true;send('dwell',Date.now()-start);}setInterval(function(){if(!finalSent&&document.visibilityState==='visible')send('dwell',Date.now()-start);},30000);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')dwell();});window.addEventListener('pagehide',dwell);}catch(e){}})();
+</script></body></html>

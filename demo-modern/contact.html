@@ -139,9 +139,9 @@ footer .fc-lock{color:#e2e8f0}
 .fc-lock.fc-peek{background:#dbeafe;color:#1d4ed8;font-weight:700;border-radius:3px;padding:0 3px}
 .fc-live{cursor:default;border-bottom:none;font-weight:600}
 #fc-bar{position:fixed;left:0;right:0;bottom:0;z-index:999;background:#0f172a;color:#f1f5f9;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;font-size:14.5px;box-shadow:0 -2px 14px rgba(0,0,0,.3)}
-#fc-bar button{background:var(--blue);color:#fff;border:0;border-radius:6px;padding:9px 18px;font-weight:700;cursor:pointer;letter-spacing:.6px}
-#fc-bar .fc-swap{color:#93c5fd;text-decoration:underline;font-weight:600;white-space:nowrap}
-#fc-bar.done{background:#166534}
+#fc-bar button{background:var(--blue);color:#fff;border:0;border-radius:6px;padding:9px 18px;font-weight:700;cursor:pointer;letter-spacing:.6px;white-space:nowrap;flex-shrink:0}
+#fc-bar .fc-swap{color:#93c5fd;text-decoration:underline;font-weight:600;white-space:normal;flex:1 1 auto;text-align:center}
+#fc-bar.done{background:#166534}#fc-bar-t{flex:1 1 100%;text-align:center}@media(max-width:640px){#fc-bar{padding:10px 12px;gap:8px;font-size:13.5px}#fc-bar button{padding:8px 14px}}
 #fc-mask{position:fixed;inset:0;background:rgba(15,23,42,.7);z-index:1000;display:none;align-items:center;justify-content:center;padding:18px}
 #fc-modal{background:#fff;border-radius:6px;max-width:430px;width:100%;padding:32px 30px;text-align:center;max-height:92vh;overflow:auto;box-shadow:0 30px 70px rgba(15,23,42,.35)}
 #fc-modal h3{font-size:25px;font-weight:800;letter-spacing:-.02em;color:var(--ink);margin-bottom:8px}

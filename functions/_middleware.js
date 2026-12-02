@@ -4,12 +4,12 @@
 // (see the setDone() call in the preview pages), so the subdomain shows the
 // live (unlocked) site while the /p/ path keeps showing the locked preview.
 const CLIENTS = {
-  'sanderscabinetry.revampwright.com': 'sanders-921c0d55',
-  'cherokeecabinets.revampwright.com': 'cherokee-e3e05375',
-  'fallscabinet.revampwright.com': 'falls-a9c6953a',
   'dickscabinets.revampwright.com': 'dicks-e2469975',
-  'jensencabinet.revampwright.com': 'jensen-79732e95',
-  'cuccaroassociates.revampwright.com': 'cuccaro-6d588d04',
+  'handorn.revampwright.com': 'handorn-fdad4674',
+  'tedesigns.revampwright.com': 'tedesigns-8c46f501',
+  'a1kitchens.revampwright.com': 'a1kitchens-eaccc473',
+  'cabinetsolutions.revampwright.com': 'cabinetsolutions-783b41f3',
+  'tucsonwoodworks.revampwright.com': 'tucson-af6b4744',
 };
 
 export async function onRequest(context) {
