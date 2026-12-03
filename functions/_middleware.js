@@ -5,9 +5,6 @@
 // live (unlocked) site while the /p/ path keeps showing the locked preview.
 const CLIENTS = {
   'dickscabinets.revampwright.com': 'dicks-e2469975',
-  'handorn.revampwright.com': 'handorn-fdad4674',
-  'tedesigns.revampwright.com': 'tedesigns-8c46f501',
-  'a1kitchens.revampwright.com': 'a1kitchens-eaccc473',
   'cabinetsolutions.revampwright.com': 'cabinetsolutions-783b41f3',
   'tucsonwoodworks.revampwright.com': 'tucson-af6b4744',
 };
