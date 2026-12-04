@@ -4,7 +4,6 @@
 // (see the setDone() call in the preview pages), so the subdomain shows the
 // live (unlocked) site while the /p/ path keeps showing the locked preview.
 const CLIENTS = {
-  'dickscabinets.revampwright.com': 'dicks-e2469975',
   'cabinetsolutions.revampwright.com': 'cabinetsolutions-783b41f3',
   'tucsonwoodworks.revampwright.com': 'tucson-af6b4744',
 };
