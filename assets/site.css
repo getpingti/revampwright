@@ -206,3 +206,14 @@ footer .cols{grid-template-columns:1fr}
 .pagehero h1{font-size:33px}
 table.cmp th,table.cmp td{padding:10px;font-size:13.5px}
 }
+
+/* Intake form (contact page, new inbound model) */
+.form{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px}
+.form label{display:block;font-weight:600;font-size:14.5px;color:var(--navy);margin:0 0 6px}
+.form label .req{color:#c0392b}
+.form input,.form select,.form textarea{width:100%;padding:12px 14px;border:1.5px solid #d5e2f2;border-radius:6px;font:inherit;font-size:15.5px;color:var(--ink);background:#fff;margin-bottom:16px}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--blue)}
+.form .two-col{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.form .ok{display:none;background:#e8f7ee;color:#1d7a3d;border:1px solid #bfe6cc;border-radius:8px;padding:14px 16px;margin-top:16px;font-size:15px}
+.form .err{display:none;background:#fdecea;color:#a93226;border:1px solid #f5c6c0;border-radius:8px;padding:14px 16px;margin-top:16px;font-size:15px}
+@media(max-width:640px){.form .two-col{grid-template-columns:1fr}}

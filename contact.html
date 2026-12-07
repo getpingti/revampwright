@@ -3,53 +3,87 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact — RevampWright</title>
-<meta name="description" content="Contact RevampWright: hello@revampwright.com. Replies within one business day.">
+<title>Contact — send us your website for a free 1–2 page design — RevampWright</title>
+<meta name="description" content="Send RevampWright your website URL and get a free 1–2 page redesign. Replies within one business day.">
 <link rel="stylesheet" href="/assets/site.css?v=2">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <div class="topbar"><div class="wrap">
 <span><b>RevampWright</b>&nbsp; Website redesign studio</span>
 <span><b>Email</b>&nbsp; <a href="mailto:hello@revampwright.com">hello@revampwright.com</a></span>
-<span class="right"><span>Replies within one business day</span><span>Preview first · Pay second</span></span>
+<span class="right"><span>Replies within one business day</span><span>Free 1–2 page design · $499 flat</span></span>
 </div></div>
 <header class="site"><div class="wrap">
 <a class="logo" href="/">Revamp<b>Wright</b></a>
 <nav class="main"><a href="/pricing.html">Pricing</a><a href="/how-it-works.html">How it works</a><a href="/sample.html">Sample</a><a href="/about.html">About</a><a href="/contact.html" class="on">Contact</a></nav>
-<a class="btn" href="/sample.html">View a sample</a>
+<a class="btn" href="/contact.html">Send us your website</a>
 </div></header>
-<div class="pagehero"><div class="wrap"><div class="crumb">Home · Contact</div><h1>Contact us</h1><p>The fastest way to reach the studio is email. We answer ourselves — no ticket queue, no call center.</p></div></div>
+<div class="pagehero"><div class="wrap"><div class="crumb">Home · Contact</div><h1>Send us your website</h1><p>The fastest way to start is the form below, or email us directly. We review your site and reply within one business day with our assessment and your free 1–2 page design.</p></div></div>
 
 <section><div class="wrap">
-<div class="split rv">
+<div class="split rv" style="align-items:start">
 <div class="lft">
 <span class="tag">Get In Touch</span>
-<h2 style="font-size:31px">Have any questions?</h2>
+<h2 style="font-size:31px">What to send</h2>
+<ul class="points">
+<li><b>Your website address.</b> The site you want redesigned is the whole starting point.</li>
+<li><b>Your business name.</b> So we know whose shop we're looking at.</li>
+<li><b>Your email.</b> Where we send the review and your free design.</li>
+<li><b>What bothers you about the current site?</b> Optional. One line is plenty, and it helps us design the right pages.</li>
+</ul>
 <div class="cinfo">
 <div><span class="dot">✉</span><b>Email</b><a href="mailto:hello@revampwright.com" style="font-size:18px;font-weight:600">hello@revampwright.com</a></div>
 <div><span class="dot">◷</span><b>Response time</b>Within one business day, usually much faster</div>
-<div><span class="dot">⌖</span><b>Studio</b>RevampWright — website redesign studio<br>Working with clients across the US, entirely online</div>
+<div><span class="dot">⌖</span><b>Studio</b>RevampWright, website redesign studio<br>Working with clients across the US, entirely online</div>
 </div>
-<p style="color:var(--mut);font-size:15.5px">If you received a preview from us, reply to that email — it comes straight to the same desk.</p>
+<p style="color:var(--mut);font-size:15.5px">Prefer email? Write to <a href="mailto:hello@revampwright.com">hello@revampwright.com</a> with your website address. Same desk, same reply time.</p>
+<p style="color:var(--mut);font-size:15.5px">Already a customer? Your dashboard has your website status, renewal date and self-service tools. Log in from your website's owner link, or email us and we'll resend your access details.</p>
 </div>
 <div class="rgt">
-<span class="tag">Already A Customer?</span>
-<h2 style="font-size:31px">Your dashboard has it covered</h2>
-<p style="color:var(--mut);margin-bottom:20px">Your dashboard has your website status, renewal date and self-service tools — update your contact details, connect your domain, manage your care plan or request a refund inside the 7-day window.</p>
-<p style="color:var(--mut);margin-bottom:24px">Log in from your website's owner link, or email us and we'll resend your access details.</p>
-<p><a class="btn" href="mailto:hello@revampwright.com">Email the studio</a>&nbsp;&nbsp;<a class="btn outline" href="/sample.html">See a sample first</a></p>
+<form class="form" id="intake" action="/api/contact" method="post">
+<h2 style="font-size:26px;margin-bottom:6px">Get my free 1–2 page design</h2>
+<p style="color:var(--mut);font-size:15.5px;margin-bottom:22px">Free, no obligation. We reply within one business day.</p>
+<div><label for="f-company">Company name <span class="req">*</span></label><input id="f-company" type="text" name="company" placeholder="e.g. Sanders Cabinetry" autocomplete="organization" required></div>
+<div><label for="f-url">Your current website <span class="req">*</span></label><input id="f-url" type="url" name="site_url" placeholder="https://yourwebsite.com" autocomplete="url" required></div>
+<div class="two-col">
+<div><label for="f-email">Email <span class="req">*</span></label><input id="f-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required></div>
+<div><label for="f-phone">Phone <span style="color:var(--mut);font-weight:400">(optional)</span></label><input id="f-phone" type="tel" name="phone" placeholder="(555) 123-4567" autocomplete="tel"></div>
+</div>
+<div><label for="f-notes">What bothers you most about your current site? <span style="color:var(--mut);font-weight:400">(optional)</span></label><input id="f-notes" type="text" name="notes" placeholder="e.g. Looks terrible on phones" autocomplete="off"></div>
+<div><label for="f-pages">Roughly how many pages? <span style="color:var(--mut);font-weight:400">(optional)</span></label><select id="f-pages" name="pages"><option value="">Not sure</option><option>1–5 pages</option><option>6–15 pages</option><option>16+ pages</option></select></div>
+<div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Leave this field empty</label><input type="text" name="website_hp" tabindex="-1" autocomplete="off"></div>
+<div class="cf-turnstile" data-sitekey="0x4AAAAAAGA6bl-BSgkX3PY6" data-theme="light" style="margin-bottom:16px"></div>
+<button class="btn" id="sendbtn" type="submit" style="width:100%">Send my website and get my free design ›</button>
+<div class="ok" id="form-ok">Thanks, we've got your website. We'll reply within one business day with our review and your free 1–2 page design.</div>
+<div class="err" id="form-err"></div>
+</form>
 </div>
 </div>
 </div></section>
 <footer><div class="wrap">
 <div class="cols">
-<div><div class="flogo">Revamp<b>Wright</b></div><p style="margin-top:12px">Finished websites for small businesses. Preview first, pay only if you love it.</p></div>
-<div><h4>Explore</h4><ul><li><a href="/pricing.html">Pricing</a></li><li><a href="/how-it-works.html">How it works</a></li><li><a href="/sample.html">Sample website</a></li><li><a href="/about.html">About</a></li></ul></div>
+<div><div class="flogo">Revamp<b>Wright</b></div><p style="margin-top:12px">Send us your website and get a free 1–2 page redesign. Pay $499 only if you love it.</p></div>
+<div><h4>Explore</h4><ul><li><a href="/pricing.html">Pricing</a></li><li><a href="/how-it-works.html">How it works</a></li><li><a href="/sample.html">Sample website</a></li><li><a href="/cabinet-website-redesign.html">Cabinet website redesign</a></li><li><a href="/about.html">About</a></li></ul></div>
 <div><h4>Our Service</h4><ul><li><a href="/how-it-works.html">Website redesign</a></li><li><a href="/pricing.html">Hosting &amp; care plan</a></li><li><a href="/pricing.html">Domain connection</a></li><li><a href="/legal.html#refund">Refund policy</a></li></ul></div>
 <div><h4>Get In Touch</h4><ul><li><a href="mailto:hello@revampwright.com">hello@revampwright.com</a></li><li>Replies within one business day</li><li>Serving small businesses across the US</li></ul></div>
 </div>
 <div class="fine">© 2026 RevampWright. All rights reserved.</div>
 </div></footer>
 <script>var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});</script>
+<script>
+(function(){
+var f=document.getElementById('intake');if(!f)return;
+f.addEventListener('submit',function(e){
+e.preventDefault();
+var b=document.getElementById('sendbtn');var err=document.getElementById('form-err');
+err.style.display='none';b.disabled=true;b.textContent='Sending…';
+fetch('/api/contact',{method:'POST',body:new FormData(f)}).then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});}).then(function(x){
+if(x.ok&&x.j.ok){f.style.display='none';document.getElementById('form-ok').style.display='block';}
+else{err.textContent='Sorry, that did not go through ('+((x.j&&x.j.error)||'please try again')+'). You can also email us directly at hello@revampwright.com.';err.style.display='block';b.disabled=false;b.textContent='Send my website and get my free design ›';}
+}).catch(function(){err.textContent='Sorry, that did not go through (network error). You can also email us directly at hello@revampwright.com.';err.style.display='block';b.disabled=false;b.textContent='Send my website and get my free design ›';});
+});
+})();
+</script>
 </body></html>
